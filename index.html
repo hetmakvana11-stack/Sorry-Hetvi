@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Best Friend 💜</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow:hidden;
+    background:linear-gradient(135deg,#6a11cb,#ff4e9b);
+    color:white;
+}
+
+.container{
+    display:flex;
+    width:400%;
+    min-height:100vh;
+    transition:transform 0.8s ease-in-out;
+}
+
+.page{
+    width:100vw;
+    min-height:100vh;
+    flex-shrink:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+    text-align:center;
+}
+
+.glow{
+    font-size: clamp(1rem, 3vw, 1.4rem);
+    font-weight:900;
+    margin-bottom:20px;
+    animation:glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 10px #fff,0 0 20px #ffb3ec;}
+    to{text-shadow:0 0 20px #fff,0 0 40px #ff1ab3;}
+}
+
+h1{
+    font-size: clamp(1rem, 3vw, 1.4rem);
+    margin-bottom:20px;
+}
+
+
+p{
+    max-width:800px;
+    font-size: clamp(1rem, 3vw, 1.4rem);
+    line-height:1.8;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 30px;
+    font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#ff4e9b;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:active{
+    transform:scale(0.95);
+}
+
+.heart{
+    position:absolute;
+    font-size:20px;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+    0%{transform:translateY(-10px);opacity:1;}
+    100%{transform:translateY(100vh);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mp3">
+</audio>
+
+<div class="container" id="container">
+
+<!-- PAGE 1 -->
+<div class="page">
+<div class="glow">Hetvi 💜</div>
+<p>
+Before you say “drama band kar” 😭 just listen.  
+This isn’t just an apology. This is a full Bollywood-level emotional production because you deserve nothing less.  
+
+I know I replied late. And maybe it felt like I didn’t care. But the last thing I ever want is for you to feel unimportant. Because you are genuinely one of the most important people in my life.  
+
+You’re not just my best friend. You’re the person who knows my moods without explanation. The one who roasts me but also defends me. The one who listens to my nonsense and somehow still stays.  
+
+If being late was a crime, I deserve dramatic slow motion regret with background music 🎬  
+
+But losing you over something small? That would be the worst plot twist ever.  
+
+So please… continue this emotional journey with me.
+</p>
+<button onclick="next()">Continue 💜</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+<h1>I’m Really Sorry 🥺</h1>
+<p>
+This isn’t the casual “sorry yaar” type. This is real.  
+
+Sometimes time runs away. Sometimes life gets messy. But that’s never an excuse to make someone I care about feel ignored — especially not you.  
+
+If I could rewind time, I would reply faster than your WiFi speed (which is honestly impressive 😭).  
+
+You matter to me more than my sleep. More than my laziness. Even more than my phone battery at 5%. And you know that’s serious.  
+
+I never want to be the reason behind even your smallest sadness. Because when you’re upset, it genuinely affects me.  
+
+We joke. We fight. We act dramatic. But underneath all of that is something solid — our friendship.  
+
+And that? I will always protect.
+</p>
+<button onclick="next()">Keep Going ✨</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+<h1>Best Friend Forever 💞</h1>
+<p>
+You’re my safe place. My comfort human. My permanent person.  
+
+The one I can be completely stupid with. The one who understands my silence. The one who adds extra chaos instead of judging my weirdness.  
+
+Some people come temporarily. But you feel permanent. Like someone life decided to gift me and say, “Handle carefully.”  
+
+We’ve shared laughs, random gossip, overthinking sessions, dramatic reactions, and those “I’m done with everything” talks. And through all of it, you stayed.  
+
+That’s rare. That’s special. That’s something I value more than I say.  
+
+And if replying late is my biggest crime, I promise to become at least top 10 fastest repliers in your chat 😌  
+
+Because best friends don’t let ego win.  
+They fix things.  
+And I choose us. Always.
+</p>
+<button onclick="next()">Final Page 🥺</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+<h1>Forgive Me? 💜</h1>
+<p>
+This is the final dramatic scene. Imagine emotional background music playing 🎬  
+
+Bade bade deshon mein aisi choti choti late replies hoti rehti hain 😌  
+
+But seriously… you are important to me.  
+You are appreciated.  
+You are loved — in the best friend way, don’t overthink 😭  
+
+No late reply can change the fact that you’re my lifetime subscription with no cancellation option.  
+
+If I mess up, I want to fix it. If I annoy you, I want to understand it.  
+
+Because having you in my life isn’t something I take lightly.  
+
+So… forgive me? Let’s go back to being chaotic, dramatic, and unstoppable together 💖
+</p>
+<button onclick="forgive()">Yes, I Forgive You 💕</button>
+<button id="noBtn" onclick="hideNo()">No, I Will Not 😤</button>
+
+<p id="errorMessage" style="display:none; font-size:1.5rem; margin-top:20px; font-weight:bold;">
+Error 404: Anger Not Found 😌
+</p>
+</div>
+
+</div>
+
+<script>
+let currentPage=0;
+
+function next(){
+currentPage++;
+document.getElementById("container").style.transform=
+"translateX(-"+currentPage*100+"vw)";
+}
+
+function forgive(){
+
+// Show thank you message
+let message = document.createElement("h2");
+message.innerText = "You Forgave Me 😭💜 Thank You For Being My Forever Best Friend";
+message.style.position = "absolute";
+message.style.top = "40%";
+message.style.width = "100%";
+message.style.textAlign = "center";
+message.style.fontSize = "2rem";
+message.style.animation = "glow 1.5s ease-in-out infinite alternate";
+document.body.appendChild(message);
+
+// Heart rain
+for(let i=0;i<100;i++){
+let heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="💖";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*2+3)+"s";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),5000);
+}
+}
+function moveButton(){
+    const btn = document.getElementById("noBtn");
+    const x = Math.random() * (window.innerWidth - 200);
+    const y = Math.random() * (window.innerHeight - 100);
+    btn.style.position = "absolute";
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+}
+
+function forgive(){
+    alert("YAYYY 😭💜 I Knew My Best Friend Would Forgive Me!");
+}
+function hideNo(){
+    const btn = document.getElementById("noBtn");
+    btn.style.display = "none";
+}
+
+function forgive(){
+    alert("YAYYY 😭💜 I Knew My Best Friend Would Forgive Me!");
+}
+function hideNo(){
+    const btn = document.getElementById("noBtn");
+    const message = document.getElementById("errorMessage");
+
+    btn.style.display = "none";
+    message.style.display = "block";
+}
+
+function forgive(){
+    alert("YAYYY 😭💜 I Knew My Best Friend Would Forgive Me!");
+}
+</script>
+
+</body>
+</html>
